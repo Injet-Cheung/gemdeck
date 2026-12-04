@@ -1,0 +1,39 @@
+{
+  "name": "gemdeck",
+  "productName": "GemDeck",
+  "version": "0.3.0",
+  "description": "Desktop workbench unifying Google AI cloud apps and the local Gemini CLI agent.",
+  "main": "src/main/index.js",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/Injet-Cheung/gemdeck#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Injet-Cheung/gemdeck.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Injet-Cheung/gemdeck/issues"
+  },
+  "keywords": [
+    "electron",
+    "gemini",
+    "gemini-cli",
+    "google-ai",
+    "notebooklm",
+    "desktop-app",
+    "workbench",
+    "macos"
+  ],
+  "scripts": {
+    "start": "electron .",
+    "selftest": "electron . --self-test",
+    "icon": "python3 scripts/gen-icon.py"
+  },
+  "devDependencies": {
+    "electron": ">=33.0.0"
+  },
+  "dependencies": {
+    "@xterm/addon-fit": "^0.11.0",
+    "@xterm/xterm": "^6.0.0"
+  }
+}

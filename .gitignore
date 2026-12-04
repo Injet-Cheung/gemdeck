@@ -1,0 +1,11 @@
+node_modules/
+dist/
+out/
+promo-video/
+.playwright-mcp/
+scripts/__pycache__/
+*.pyc
+*.log
+.DS_Store
+.env
+.env.*
