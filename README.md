@@ -10,6 +10,12 @@
 [![Electron](https://img.shields.io/badge/Electron-33%2B-47848F.svg)](https://www.electronjs.org/)
 [![Version](https://img.shields.io/badge/Version-0.3.0-0b57d0.svg)](#)
 
+
+https://github.com/user-attachments/assets/fe28a500-dc3e-42f8-b158-6902bf09240a
+
+
+
+
 **English** | [简体中文](./README_ZH.md)
 
 </div>
